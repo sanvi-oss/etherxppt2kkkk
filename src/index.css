@@ -55,6 +55,7 @@ html.dark body {
 
 ::-webkit-scrollbar-track {
   background: #f1f1f1;
+  border-radius: 4px;
 }
 
 .dark ::-webkit-scrollbar-track {
@@ -64,6 +65,7 @@ html.dark body {
 ::-webkit-scrollbar-thumb {
   background: #c1c1c1;
   border-radius: 4px;
+  transition: background-color 0.2s ease;
 }
 
 .dark ::-webkit-scrollbar-thumb {
@@ -76,6 +78,35 @@ html.dark body {
 
 .dark ::-webkit-scrollbar-thumb:hover {
   background: #9ca3af;
+}
+
+/* Slide thumbnails container specific scrolling */
+.slide-thumbnails-container {
+  scroll-behavior: smooth;
+  scrollbar-width: thin;
+  scrollbar-color: #c1c1c1 #f1f1f1;
+}
+
+.dark .slide-thumbnails-container {
+  scrollbar-color: #6b7280 #374151;
+}
+
+/* Slide thumbnail animations */
+.slide-thumbnail {
+  scroll-margin: 20px;
+}
+
+.slide-thumbnail:hover {
+  transform: translateX(4px);
+}
+
+.slide-thumbnail.active {
+  transform: translateX(8px) scale(1.02);
+}
+
+/* Smooth scrolling for all containers */
+* {
+  scroll-behavior: smooth;
 }
 
 /* Slide editor specific styles */

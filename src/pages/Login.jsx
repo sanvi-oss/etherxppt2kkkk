@@ -103,12 +103,19 @@ const Login = () => {
         </form>
 
         <div className="mt-6 text-center">
-          <p className={`${isDark ? 'text-gray-300' : 'text-white/80'}`}>
-            Don't have an account?{' '}
-            <Link to="/signup" className={`${isDark ? 'text-blue-400' : 'text-white'} font-medium hover:underline`}>
-              Sign up
-            </Link>
-          </p>
+          <div className="space-y-2">
+            <p className={`${isDark ? 'text-gray-300' : 'text-white/80'}`}>
+              <Link to="/forgot-password" className={`${isDark ? 'text-blue-400' : 'text-white'} font-medium hover:underline`}>
+                Forgot your password?
+              </Link>
+            </p>
+            <p className={`${isDark ? 'text-gray-300' : 'text-white/80'}`}>
+              Don't have an account?{' '}
+              <Link to="/signup" className={`${isDark ? 'text-blue-400' : 'text-white'} font-medium hover:underline`}>
+                Sign up
+              </Link>
+            </p>
+          </div>
         </div>
 
         <div className="mt-4 text-center">

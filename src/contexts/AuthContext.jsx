@@ -67,11 +67,39 @@ export const AuthProvider = ({ children }) => {
     localStorage.removeItem('user');
   };
 
+  const forgotPassword = async (email) => {
+    // Simulate forgot password API call
+    return new Promise((resolve, reject) => {
+      setTimeout(() => {
+        if (email && email.includes('@')) {
+          resolve({ message: 'Password reset instructions sent to your email' });
+        } else {
+          reject(new Error('Please enter a valid email address'));
+        }
+      }, 2000);
+    });
+  };
+
+  const resetPassword = async (token, newPassword) => {
+    // Simulate reset password API call
+    return new Promise((resolve, reject) => {
+      setTimeout(() => {
+        if (token && newPassword && newPassword.length >= 6) {
+          resolve({ message: 'Password reset successfully' });
+        } else {
+          reject(new Error('Invalid token or password'));
+        }
+      }, 2000);
+    });
+  };
+
   const value = {
     user,
     login,
     signup,
     logout,
+    forgotPassword,
+    resetPassword,
     loading
   };
 

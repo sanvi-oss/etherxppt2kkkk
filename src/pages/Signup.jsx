@@ -146,11 +146,16 @@ const Signup = () => {
           </button>
         </form>
 
-        <div className="mt-6 text-center">
+        <div className="mt-6 text-center space-y-2">
           <p className={`${isDark ? 'text-gray-300' : 'text-white/80'}`}>
             Already have an account?{' '}
             <Link to="/login" className={`${isDark ? 'text-purple-400' : 'text-white'} font-medium hover:underline`}>
               Sign in
+            </Link>
+          </p>
+          <p className={`${isDark ? 'text-gray-300' : 'text-white/80'}`}>
+            <Link to="/forgot-password" className={`${isDark ? 'text-purple-400' : 'text-white'} font-medium hover:underline`}>
+              Forgot your password?
             </Link>
           </p>
         </div>
